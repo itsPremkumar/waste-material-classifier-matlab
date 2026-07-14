@@ -1,0 +1,6 @@
+# Drop your dataset here, organized by class:
+#   sample_images/glass/*.jpg
+#   sample_images/metal/*.jpg
+#   sample_images/paper/*.jpg
+#   sample_images/plastic/*.jpg
+# Images are git-ignored; this file keeps the folder in the repo.

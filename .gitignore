@@ -1,0 +1,17 @@
+# Waste-material classifier MATLAB scripts
+sample_images/*
+!sample_images/.gitkeep
+*.asv
+*.mat
+*.mlapp
+*.mlx
+*.p
+/pre_processed_images/
+/enhanced_images/
+/restored_images/
+/result/
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
+*.tmp
